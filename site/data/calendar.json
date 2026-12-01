@@ -1,42 +1,8 @@
 {
- "built_at": "2026-11-29T13:57:50Z",
- "from": "2026-11-29",
- "to": "2027-01-13",
+ "built_at": "2026-12-01T23:26:39Z",
+ "from": "2026-12-02",
+ "to": "2027-01-16",
  "events": [
-  {
-   "id": "2026-12-01-hicp-flash",
-   "date": "2026-12-01",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "Inflation (HICP), flash estimate, November",
-   "publisher": "Eurostat",
-   "tier": 1,
-   "datasets": [
-    "prc_hicp_fpd",
-    "prc_hicp_minr",
-    "HICP"
-   ],
-   "chart_ids": [
-    "hicp-headline-core",
-    "hicp-flash-final",
-    "ecb-underlying",
-    "europe-at-a-glance",
-    "hicp-administered",
-    "hicp-bank",
-    "hicp-components",
-    "hicp-constant-tax",
-    "hicp-contributions",
-    "hicp-countries",
-    "hicp-country-heatmap",
-    "intl-inflation",
-    "intl-overview",
-    "intl-real-policy-rates",
-    "real-wages",
-    "wages-table",
-    "hicp-3m-annualised"
-   ],
-   "period": "2026-11"
-  },
   {
    "id": "2026-12-02-unemployment",
    "date": "2026-12-02",
@@ -699,6 +665,53 @@
     "household-saving-rate"
    ],
    "period": "2026-Q3"
+  },
+  {
+   "id": "2027-01-14-industrial-production",
+   "date": "2027-01-14",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Industrial production, November 2026",
+   "publisher": "Eurostat",
+   "tier": 2,
+   "datasets": [
+    "sts_inpr_m"
+   ],
+   "chart_ids": [
+    "industrial-production",
+    "monthly-activity-table"
+   ],
+   "period": "2026-11"
+  },
+  {
+   "id": "2027-01-15-trade",
+   "date": "2027-01-15",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "International trade in goods, November 2026",
+   "publisher": "Eurostat",
+   "tier": 2,
+   "datasets": [
+    "ext_st_eu27_2020sitc"
+   ],
+   "chart_ids": [],
+   "period": "2026-11"
+  },
+  {
+   "id": "2027-01-15-bankruptcies",
+   "date": "2027-01-15",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Business registrations and bankruptcies",
+   "publisher": "Eurostat",
+   "tier": 3,
+   "datasets": [
+    "sts_rb_q"
+   ],
+   "chart_ids": [
+    "business-demography"
+   ],
+   "period": null
   }
  ]
 }

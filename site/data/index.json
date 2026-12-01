@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built_at": "2026-12-01T07:06:51Z",
+ "built_at": "2026-12-01T23:23:30Z",
  "pages": [
   {
    "id": "gdp",
@@ -604,28 +604,28 @@
   {
    "id": "hicp",
    "label": "Inflation",
-   "value": 4.0,
+   "value": 3.7,
    "unit": "% y/y",
-   "period": "2026-10",
-   "previous": 3.8,
+   "period": "2026-11",
+   "previous": 4.0,
    "decimals": 1,
    "good_direction": "none",
    "chart_id": "hicp-headline-core",
    "page": "inflation",
-   "flag": null
+   "flag": "e"
   },
   {
    "id": "hicp-core",
    "label": "Core inflation",
-   "value": 2.6,
+   "value": 2.4,
    "unit": "% y/y",
-   "period": "2026-10",
-   "previous": 2.5,
+   "period": "2026-11",
+   "previous": 2.6,
    "decimals": 1,
    "good_direction": "none",
    "chart_id": "hicp-headline-core",
    "page": "inflation",
-   "flag": null
+   "flag": "e"
   },
   {
    "id": "dfr",
@@ -645,7 +645,7 @@
    "label": "10-year yield (AAA)",
    "value": 3.31,
    "unit": "%",
-   "period": "2026-11-27",
+   "period": "2026-11-30",
    "previous": 3.31,
    "decimals": 2,
    "good_direction": "none",
@@ -656,10 +656,10 @@
   {
    "id": "eur-usd",
    "label": "EUR/USD",
-   "value": 1.0894,
+   "value": 1.0907,
    "unit": "US$ per €",
-   "period": "2026-11-30",
-   "previous": 1.0957,
+   "period": "2026-12-01",
+   "previous": 1.0894,
    "decimals": 4,
    "good_direction": "none",
    "chart_id": "eur-usd",
