@@ -1,13 +1,13 @@
 id,label,value,unit,period,previous,decimals,good_direction,flag,chart_id,page,series,source,data_updated,built_at
-gdp-qq,GDP growth,0.4,% q/q,2026-Q3,0.6,1,up,,gdp-growth,gdp,gdp_qoq,Eurostat (namq_10_gdp),2026-12-01T23:00:00+0100,2026-12-03T04:31:22Z
-unemployment,Unemployment rate,6.6,%,2026-10,6.5,1,down,,unemployment-rate,labour,unemployment_rate,Eurostat (une_rt_m),2026-12-02T11:00:00+0100,2026-12-03T04:31:22Z
-hicp,Inflation,3.7,% y/y,2026-11,4.0,1,none,e,hicp-headline-core,inflation,hicp_headline,Eurostat (prc_hicp_minr),2026-12-01T11:00:00+0100,2026-12-03T04:31:22Z
-hicp-core,Core inflation,2.4,% y/y,2026-11,2.6,1,none,e,hicp-headline-core,inflation,hicp_core,Eurostat (prc_hicp_minr),2026-12-01T11:00:00+0100,2026-12-03T04:31:22Z
-dfr,ECB deposit rate,2.5,%,2026-09-16,2.25,2,none,,policy-rates,ecb,dfr,ECB (FM),2026-09-10T14:22:33+0000,2026-12-03T04:31:22Z
-yield-10y,10-year yield (AAA),3.35,%,2026-12-01,3.31,2,none,,yields-aaa,financial,yc_aaa_10y,ECB (YC),2026-12-02T11:00:00+0000,2026-12-03T04:31:22Z
-eur-usd,EUR/USD,1.0856,US$ per €,2026-12-02,1.0907,4,none,,eur-usd,financial,eurusd,ECB (EXR),2026-12-02T14:57:05+0000,2026-12-03T04:31:22Z
-esi,Economic sentiment,95.8,"index, long-run average = 100",2026-11,96.5,1,up,,economic-sentiment,europe,esi,Eurostat (ei_bssi_m_r2),2026-11-27T11:00:00+0100,2026-12-03T04:31:22Z
-wages,Negotiated wages,2.6,% y/y,2026-Q3,2.5,1,none,,wage-growth,wages,negotiated_wages,ECB (INW),2026-11-19T15:13:19+0000,2026-12-03T04:31:22Z
-job-vacancies,Job vacancy rate,2.1,%,2026-Q3,2.1,1,none,,job-vacancy-rate,labour,job_vacancy_rate,Eurostat (jvs_q_r21),2026-11-19T11:00:00+0100,2026-12-03T04:31:22Z
-gov-debt,Government debt,88.8,% of GDP,2026-Q2,88.4,1,down,p,gov-debt,fiscal,gov_debt,Eurostat (gov_10q_ggdebt),2026-11-12T23:00:00+0100,2026-12-03T04:31:22Z
-job-postings,Job postings (Indeed),105.1,"index, Feb 2020 = 100",2026-11-13,105.2,1,up,,indeed-postings,labour,indeed_postings_ea,Indeed Hiring Lab,,2026-12-03T04:31:22Z
+gdp-qq,GDP growth,0.4,% q/q,2026-Q3,0.6,1,up,,gdp-growth,gdp,gdp_qoq,Eurostat (namq_10_gdp),2026-12-01T23:00:00+0100,2026-12-03T18:19:58Z
+unemployment,Unemployment rate,6.6,%,2026-10,6.5,1,down,,unemployment-rate,labour,unemployment_rate,Eurostat (une_rt_m),2026-12-02T11:00:00+0100,2026-12-03T18:19:58Z
+hicp,Inflation,3.7,% y/y,2026-11,4.0,1,none,e,hicp-headline-core,inflation,hicp_headline,Eurostat (prc_hicp_minr),2026-12-01T11:00:00+0100,2026-12-03T18:19:58Z
+hicp-core,Core inflation,2.4,% y/y,2026-11,2.6,1,none,e,hicp-headline-core,inflation,hicp_core,Eurostat (prc_hicp_minr),2026-12-01T11:00:00+0100,2026-12-03T18:19:58Z
+dfr,ECB deposit rate,2.5,%,2026-09-16,2.25,2,none,,policy-rates,ecb,dfr,ECB (FM),2026-09-10T14:22:33+0000,2026-12-03T18:19:58Z
+yield-10y,10-year yield (AAA),3.35,%,2026-12-02,3.35,2,none,,yields-aaa,financial,yc_aaa_10y,ECB (YC),2026-12-03T11:00:00+0000,2026-12-03T18:19:58Z
+eur-usd,EUR/USD,1.0827,US$ per €,2026-12-03,1.0856,4,none,,eur-usd,financial,eurusd,ECB (EXR),2026-12-03T14:57:12+0000,2026-12-03T18:19:58Z
+esi,Economic sentiment,95.8,"index, long-run average = 100",2026-11,96.5,1,up,,economic-sentiment,europe,esi,Eurostat (ei_bssi_m_r2),2026-11-27T11:00:00+0100,2026-12-03T18:19:58Z
+wages,Negotiated wages,2.6,% y/y,2026-Q3,2.5,1,none,,wage-growth,wages,negotiated_wages,ECB (INW),2026-11-19T15:13:19+0000,2026-12-03T18:19:58Z
+job-vacancies,Job vacancy rate,2.1,%,2026-Q3,2.1,1,none,,job-vacancy-rate,labour,job_vacancy_rate,Eurostat (jvs_q_r21),2026-11-19T11:00:00+0100,2026-12-03T18:19:58Z
+gov-debt,Government debt,88.8,% of GDP,2026-Q2,88.4,1,down,p,gov-debt,fiscal,gov_debt,Eurostat (gov_10q_ggdebt),2026-11-12T23:00:00+0100,2026-12-03T18:19:58Z
+job-postings,Job postings (Indeed),105.1,"index, Feb 2020 = 100",2026-11-13,105.2,1,up,,indeed-postings,labour,indeed_postings_ea,Indeed Hiring Lab,,2026-12-03T18:19:58Z
