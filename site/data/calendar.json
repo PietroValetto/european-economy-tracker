@@ -1,22 +1,8 @@
 {
- "built_at": "2026-12-03T04:36:34Z",
- "from": "2026-12-03",
- "to": "2027-01-17",
+ "built_at": "2026-12-04T05:47:44Z",
+ "from": "2026-12-04",
+ "to": "2027-01-18",
  "events": [
-  {
-   "id": "2026-12-03-producer-prices",
-   "date": "2026-12-03",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "Industrial producer prices, October",
-   "publisher": "Eurostat",
-   "tier": 2,
-   "datasets": [
-    "sts_inppd_m"
-   ],
-   "chart_ids": [],
-   "period": "2026-10"
-  },
   {
    "id": "2026-12-04-retail-trade",
    "date": "2026-12-04",
