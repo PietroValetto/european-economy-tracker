@@ -1,39 +1,8 @@
 {
- "built_at": "2026-12-04T05:47:44Z",
- "from": "2026-12-04",
- "to": "2027-01-18",
+ "built_at": "2026-12-05T14:01:27Z",
+ "from": "2026-12-05",
+ "to": "2027-01-19",
  "events": [
-  {
-   "id": "2026-12-04-retail-trade",
-   "date": "2026-12-04",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "Retail trade, October",
-   "publisher": "Eurostat",
-   "tier": 2,
-   "datasets": [
-    "sts_trtu_m"
-   ],
-   "chart_ids": [
-    "monthly-activity-table",
-    "retail-sales"
-   ],
-   "period": "2026-10"
-  },
-  {
-   "id": "2026-12-04-import-prices",
-   "date": "2026-12-04",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "Industrial import prices, October",
-   "publisher": "Eurostat",
-   "tier": 3,
-   "datasets": [
-    "sts_inpi_m"
-   ],
-   "chart_ids": [],
-   "period": "2026-10"
-  },
   {
    "id": "2026-12-07-gdp-full",
    "date": "2026-12-07",
@@ -647,6 +616,58 @@
     "business-demography"
    ],
    "period": null
+  },
+  {
+   "id": "2027-01-19-balance-of-payments",
+   "date": "2027-01-19",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Balance of payments, November 2026",
+   "publisher": "Eurostat",
+   "tier": 2,
+   "datasets": [
+    "bop_c6_m",
+    "bop_c6_q"
+   ],
+   "chart_ids": [],
+   "period": "2026-11"
+  },
+  {
+   "id": "2027-01-19-hicp-final",
+   "date": "2027-01-19",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Inflation (HICP), final, December 2026",
+   "publisher": "Eurostat",
+   "tier": 2,
+   "datasets": [
+    "prc_hicp_minr",
+    "prc_hicp_ctr",
+    "prc_hicp_ct",
+    "prc_hicp_fpd",
+    "prc_hicp_inw",
+    "HICP"
+   ],
+   "chart_ids": [
+    "hicp-headline-core",
+    "ecb-underlying",
+    "europe-at-a-glance",
+    "hicp-administered",
+    "hicp-bank",
+    "hicp-components",
+    "hicp-constant-tax",
+    "hicp-contributions",
+    "hicp-countries",
+    "hicp-country-heatmap",
+    "intl-inflation",
+    "intl-overview",
+    "intl-real-policy-rates",
+    "real-wages",
+    "wages-table",
+    "hicp-flash-final",
+    "hicp-3m-annualised"
+   ],
+   "period": "2026-12"
   }
  ]
 }
