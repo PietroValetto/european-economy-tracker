@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-05T14:01:27Z",
- "from": "2026-12-05",
- "to": "2027-01-19",
+ "built_at": "2026-12-06T14:14:06Z",
+ "from": "2026-12-06",
+ "to": "2027-01-20",
  "events": [
   {
    "id": "2026-12-07-gdp-full",
@@ -668,6 +668,23 @@
     "hicp-3m-annualised"
    ],
    "period": "2026-12"
+  },
+  {
+   "id": "2027-01-20-construction",
+   "date": "2027-01-20",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Production in construction, November 2026",
+   "publisher": "Eurostat",
+   "tier": 2,
+   "datasets": [
+    "sts_copr_m"
+   ],
+   "chart_ids": [
+    "construction-output",
+    "monthly-activity-table"
+   ],
+   "period": "2026-11"
   }
  ]
 }
