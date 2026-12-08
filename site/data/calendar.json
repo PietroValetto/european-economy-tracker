@@ -1,76 +1,8 @@
 {
- "built_at": "2026-12-07T16:45:08Z",
- "from": "2026-12-07",
- "to": "2027-01-21",
+ "built_at": "2026-12-08T16:21:35Z",
+ "from": "2026-12-08",
+ "to": "2027-01-22",
  "events": [
-  {
-   "id": "2026-12-07-gdp-full",
-   "date": "2026-12-07",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "GDP and employment, detailed estimate, Q3 2026",
-   "publisher": "Eurostat",
-   "tier": 2,
-   "datasets": [
-    "namq_10_gdp",
-    "namq_10_pe",
-    "namq_10_a10",
-    "namq_10_a10_e",
-    "namq_10_fcs",
-    "namq_10_lp_ulc"
-   ],
-   "chart_ids": [
-    "gdp-growth",
-    "europe-at-a-glance",
-    "gdp-contributions",
-    "gdp-country-heatmap",
-    "gdp-level",
-    "gdp-level-countries",
-    "gdp-table",
-    "intl-gdp-growth",
-    "intl-gdp-level",
-    "intl-overview",
-    "real-wages",
-    "wage-growth",
-    "wages-table",
-    "employment-growth",
-    "employment-level",
-    "productivity",
-    "unit-labour-costs"
-   ],
-   "period": "2026-Q3"
-  },
-  {
-   "id": "2026-12-07-services-production",
-   "date": "2026-12-07",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "Services production, October",
-   "publisher": "Eurostat",
-   "tier": 2,
-   "datasets": [
-    "sts_sepr_m"
-   ],
-   "chart_ids": [],
-   "period": "2026-10"
-  },
-  {
-   "id": "2026-12-07-services-turnover",
-   "date": "2026-12-07",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "Services turnover",
-   "publisher": "Eurostat",
-   "tier": 3,
-   "datasets": [
-    "sts_setu_m"
-   ],
-   "chart_ids": [
-    "monthly-activity-table",
-    "services-turnover"
-   ],
-   "period": null
-  },
   {
    "id": "2026-12-11-labour-force-survey",
    "date": "2026-12-11",
@@ -685,6 +617,42 @@
     "monthly-activity-table"
    ],
    "period": "2026-11"
+  },
+  {
+   "id": "2027-01-22-government-debt",
+   "date": "2027-01-22",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Government debt, Q3 2026",
+   "publisher": "Eurostat",
+   "tier": 2,
+   "datasets": [
+    "gov_10q_ggdebt"
+   ],
+   "chart_ids": [
+    "gov-debt",
+    "europe-at-a-glance",
+    "fiscal-table"
+   ],
+   "period": "2026-Q3"
+  },
+  {
+   "id": "2027-01-22-government-deficit",
+   "date": "2027-01-22",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Government deficit, Q3 2026",
+   "publisher": "Eurostat",
+   "tier": 2,
+   "datasets": [
+    "gov_10q_ggnfa"
+   ],
+   "chart_ids": [
+    "gov-balance",
+    "gov-interest-ea",
+    "gov-revenue-expenditure"
+   ],
+   "period": "2026-Q3"
   }
  ]
 }
