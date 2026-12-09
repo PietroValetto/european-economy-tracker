@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built_at": "2026-12-08T16:09:08Z",
+ "built_at": "2026-12-09T01:57:38Z",
  "pages": [
   {
    "id": "gdp",
@@ -742,18 +742,17 @@
  ],
  "failed": [
   {
-   "id": "rate_firms",
+   "id": "ciss_it",
    "error": "FetchError: HTTP 503",
    "chart_ids": [
-    "lending-rates"
+    "ciss-countries"
    ]
   },
   {
    "id": "hicp_sa_services",
    "error": "FetchError: HTTP 503",
    "chart_ids": [
-    "hicp-3m-annualised",
-    "hicp-bank"
+    "hicp-3m-annualised"
    ]
   }
  ]
