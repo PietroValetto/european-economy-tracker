@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built_at": "2026-12-09T01:57:38Z",
+ "built_at": "2026-12-09T18:38:14Z",
  "pages": [
   {
    "id": "gdp",
@@ -643,10 +643,10 @@
   {
    "id": "yield-10y",
    "label": "10-year yield (AAA)",
-   "value": 3.26,
+   "value": 3.23,
    "unit": "%",
-   "period": "2026-12-07",
-   "previous": 3.27,
+   "period": "2026-12-08",
+   "previous": 3.26,
    "decimals": 2,
    "good_direction": "none",
    "chart_id": "yields-aaa",
@@ -656,10 +656,10 @@
   {
    "id": "eur-usd",
    "label": "EUR/USD",
-   "value": 1.0846,
+   "value": 1.088,
    "unit": "US$ per €",
-   "period": "2026-12-08",
-   "previous": 1.0865,
+   "period": "2026-12-09",
+   "previous": 1.0846,
    "decimals": 4,
    "good_direction": "none",
    "chart_id": "eur-usd",
@@ -740,20 +740,5 @@
   "NL",
   "PL"
  ],
- "failed": [
-  {
-   "id": "ciss_it",
-   "error": "FetchError: HTTP 503",
-   "chart_ids": [
-    "ciss-countries"
-   ]
-  },
-  {
-   "id": "hicp_sa_services",
-   "error": "FetchError: HTTP 503",
-   "chart_ids": [
-    "hicp-3m-annualised"
-   ]
-  }
- ]
+ "failed": []
 }
