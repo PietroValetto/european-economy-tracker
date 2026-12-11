@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-10T20:35:20Z",
- "from": "2026-12-10",
- "to": "2027-01-24",
+ "built_at": "2026-12-11T21:42:52Z",
+ "from": "2026-12-11",
+ "to": "2027-01-25",
  "events": [
   {
    "id": "2026-12-11-labour-force-survey",
@@ -255,22 +255,6 @@
    "datasets": [],
    "chart_ids": [],
    "period": "2026-12"
-  },
-  {
-   "id": "2027-01-01-energy",
-   "date": "2027-01-01",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "Monthly energy statistics",
-   "publisher": "Eurostat",
-   "tier": 3,
-   "datasets": [
-    "nrg_cb_gasm",
-    "nrg_cb_oilm",
-    "nrg_cb_em"
-   ],
-   "chart_ids": [],
-   "period": null
   },
   {
    "id": "2027-01-06-hicp-flash",
@@ -547,6 +531,22 @@
    "chart_ids": [
     "business-demography"
    ],
+   "period": null
+  },
+  {
+   "id": "2027-01-15-energy",
+   "date": "2027-01-15",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Monthly energy statistics",
+   "publisher": "Eurostat",
+   "tier": 3,
+   "datasets": [
+    "nrg_cb_gasm",
+    "nrg_cb_oilm",
+    "nrg_cb_em"
+   ],
+   "chart_ids": [],
    "period": null
   },
   {
