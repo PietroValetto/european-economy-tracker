@@ -365,7 +365,7 @@
    "frequency": "Q",
    "caveats": "The EU target of 78% applies to the EU27, shown here against the euro area rate.",
    "original": false,
-   "updated": "2026-11-06T23:00:00+0100"
+   "updated": "2026-12-10T23:00:00+0100"
   },
   {
    "id": "esi-countries",
@@ -404,7 +404,7 @@
    "frequency": "D",
    "caveats": "€STR trades a few basis points below the deposit rate because of excess liquidity.",
    "original": false,
-   "updated": "2026-12-10T07:04:56+0000"
+   "updated": "2026-12-11T07:05:26+0000"
   },
   {
    "id": "eur-usd",
@@ -1519,7 +1519,7 @@
    "frequency": "Q",
    "caveats": "Temporary-contract shares depend heavily on national labour law (Spain's 2022 reform cut its share sharply).",
    "original": false,
-   "updated": "2026-11-06T23:00:00+0100"
+   "updated": "2026-12-10T23:00:00+0100"
   },
   {
    "id": "job-vacancy-rate",
@@ -1570,7 +1570,7 @@
    "frequency": "Q",
    "caveats": "Worker flows from a survey, not employer-reported hires and separations as in JOLTS.",
    "original": false,
-   "updated": "2026-09-15T23:00:00+0200"
+   "updated": "2026-12-10T23:00:00+0100"
   },
   {
    "id": "labour-rates-table",
@@ -1612,7 +1612,7 @@
    "frequency": "M",
    "caveats": "Rows end in different months or quarters; each label states its period.",
    "original": false,
-   "updated": "2026-12-02T11:00:00+0100"
+   "updated": "2026-12-10T23:00:00+0100"
   },
   {
    "id": "labour-slack",
@@ -1629,7 +1629,7 @@
    "frequency": "Q",
    "caveats": "The denominator is the labour force plus the two inactive groups, so the unemployed share here is lower than the headline unemployment rate.",
    "original": false,
-   "updated": "2026-11-06T23:00:00+0100"
+   "updated": "2026-12-10T23:00:00+0100"
   },
   {
    "id": "lending-rates",
@@ -1663,7 +1663,7 @@
    "frequency": "Q",
    "caveats": "The European threshold is 12 months, against 27 weeks in the US statistics.",
    "original": false,
-   "updated": "2026-11-06T23:00:00+0100"
+   "updated": "2026-12-10T23:00:00+0100"
   },
   {
    "id": "markets-table",
@@ -1695,7 +1695,7 @@
    "frequency": "M",
    "caveats": "",
    "original": false,
-   "updated": "2026-12-10T17:50:44+0000"
+   "updated": "2026-12-11T07:05:26+0000"
   },
   {
    "id": "money-credit",
@@ -1847,7 +1847,7 @@
    "frequency": "D",
    "caveats": "Since March 2024 the MRO-DFR spread is 15 basis points; the DFR is the policy rate.",
    "original": false,
-   "updated": "2026-12-10T07:04:56+0000"
+   "updated": "2026-12-11T07:05:26+0000"
   },
   {
    "id": "productivity",
