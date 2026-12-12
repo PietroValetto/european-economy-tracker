@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built_at": "2026-12-12T08:18:18Z",
+ "built_at": "2026-12-12T20:20:42Z",
  "pages": [
   {
    "id": "gdp",
@@ -721,10 +721,10 @@
   {
    "id": "job-postings",
    "label": "Job postings (Indeed)",
-   "value": 105.1,
+   "value": 104.6,
    "unit": "index, Feb 2020 = 100",
-   "period": "2026-11-13",
-   "previous": 105.2,
+   "period": "2026-12-04",
+   "previous": 104.7,
    "decimals": 1,
    "good_direction": "up",
    "chart_id": "indeed-postings",

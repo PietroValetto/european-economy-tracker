@@ -139,7 +139,7 @@
    "frequency": "M",
    "caveats": "Construction is volatile and weather-dependent; the first estimate is often revised.",
    "original": false,
-   "updated": "2026-12-11T11:00:00+0100"
+   "updated": "2026-12-12T11:00:00+0100"
   },
   {
    "id": "consumer-price-expectations",
@@ -1744,7 +1744,7 @@
    "frequency": "M",
    "caveats": "The four indicators are released on different days, so their latest months can differ.",
    "original": false,
-   "updated": "2026-12-11T11:00:00+0100"
+   "updated": "2026-12-12T11:00:00+0100"
   },
   {
    "id": "national-employment-growth",
@@ -1935,7 +1935,7 @@
    "frequency": "M",
    "caveats": "Retail covers about a third of household consumption; it excludes cars, fuel stations are included.",
    "original": false,
-   "updated": "2026-12-11T11:00:00+0100"
+   "updated": "2026-12-12T11:00:00+0100"
   },
   {
    "id": "sahm-rule",
