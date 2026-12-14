@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built_at": "2026-12-13T19:40:13Z",
+ "built_at": "2026-12-14T21:54:46Z",
  "pages": [
   {
    "id": "gdp",
@@ -643,10 +643,10 @@
   {
    "id": "yield-10y",
    "label": "10-year yield (AAA)",
-   "value": 3.2,
+   "value": 3.17,
    "unit": "%",
-   "period": "2026-12-10",
-   "previous": 3.23,
+   "period": "2026-12-11",
+   "previous": 3.2,
    "decimals": 2,
    "good_direction": "none",
    "chart_id": "yields-aaa",
@@ -656,10 +656,10 @@
   {
    "id": "eur-usd",
    "label": "EUR/USD",
-   "value": 1.082,
+   "value": 1.0754,
    "unit": "US$ per €",
-   "period": "2026-12-11",
-   "previous": 1.0855,
+   "period": "2026-12-14",
+   "previous": 1.082,
    "decimals": 4,
    "good_direction": "none",
    "chart_id": "eur-usd",

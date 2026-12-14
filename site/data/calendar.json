@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-13T19:44:00Z",
- "from": "2026-12-13",
- "to": "2027-01-27",
+ "built_at": "2026-12-14T21:58:00Z",
+ "from": "2026-12-14",
+ "to": "2027-01-28",
  "events": [
   {
    "id": "2026-12-15-industrial-production",
@@ -615,6 +615,22 @@
     "gov-balance",
     "gov-interest-ea",
     "gov-revenue-expenditure"
+   ],
+   "period": "2026-Q3"
+  },
+  {
+   "id": "2027-01-28-sector-accounts-households",
+   "date": "2027-01-28",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Household accounts, second release, Q3 2026",
+   "publisher": "Eurostat",
+   "tier": 2,
+   "datasets": [
+    "nasq_10_ki"
+   ],
+   "chart_ids": [
+    "household-saving-rate"
    ],
    "period": "2026-Q3"
   }
