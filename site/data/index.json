@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built_at": "2026-12-14T21:54:46Z",
+ "built_at": "2026-12-15T12:52:34Z",
  "pages": [
   {
    "id": "gdp",
@@ -643,10 +643,10 @@
   {
    "id": "yield-10y",
    "label": "10-year yield (AAA)",
-   "value": 3.17,
+   "value": 3.16,
    "unit": "%",
-   "period": "2026-12-11",
-   "previous": 3.2,
+   "period": "2026-12-14",
+   "previous": 3.17,
    "decimals": 2,
    "good_direction": "none",
    "chart_id": "yields-aaa",
