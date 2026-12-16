@@ -530,7 +530,7 @@
  "estr": {
   "last_fetched": "2026-12-16",
   "spec": "41b4972a65d4",
-  "updated": "2026-12-15T07:05:22+0000",
+  "updated": "2026-12-16T07:04:57+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?format=csvdata&detail=dataonly&startPeriod=2019-10-01"
  },
  "eu_business_demography__BKRT": {
