@@ -1874,7 +1874,7 @@
  "fwd_2y": {
   "last_fetched": "2026-12-16",
   "spec": "9ad7194af858",
-  "updated": "2026-12-15T11:00:00+0000",
+  "updated": "2026-12-16T11:00:00+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.IF_2Y?format=csvdata&detail=dataonly&startPeriod=2019-01-01"
  },
  "fwd_6m": {
