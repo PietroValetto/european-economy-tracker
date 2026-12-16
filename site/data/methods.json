@@ -139,7 +139,7 @@
    "frequency": "M",
    "caveats": "Construction is volatile and weather-dependent; the first estimate is often revised.",
    "original": false,
-   "updated": "2026-12-12T11:00:00+0100"
+   "updated": "2026-12-15T23:00:00+0100"
   },
   {
    "id": "consumer-price-expectations",
@@ -263,7 +263,7 @@
    "frequency": "M",
    "caveats": "Built from collective agreements in a sample of large euro area countries, not from pay actually received; wage drift and workers outside agreements are not covered.",
    "original": false,
-   "updated": "2026-12-14T21:55:41+0000"
+   "updated": "2026-12-16T00:53:51+0000"
   },
   {
    "id": "economic-sentiment",
@@ -421,7 +421,7 @@
    "frequency": "D",
    "caveats": "A rise means a stronger euro.",
    "original": false,
-   "updated": "2026-12-14T14:57:04+0000"
+   "updated": "2026-12-15T14:57:03+0000"
   },
   {
    "id": "euro-effective-rate",
@@ -497,7 +497,7 @@
    "frequency": "W",
    "caveats": "Quarter-end revaluations of gold and foreign currency cause small jumps.",
    "original": false,
-   "updated": "2026-12-08T14:13:38+0000"
+   "updated": "2026-12-15T16:01:13+0000"
   },
   {
    "id": "fiscal-table",
@@ -1250,7 +1250,7 @@
    "frequency": "M",
    "caveats": "Irish pharmaceutical and contract manufacturing swing the euro area index from month to month.",
    "original": false,
-   "updated": "2026-12-15T11:00:00+0100"
+   "updated": "2026-12-15T23:00:00+0100"
   },
   {
    "id": "inflation-expectations-consumers",
@@ -1695,7 +1695,7 @@
    "frequency": "M",
    "caveats": "",
    "original": false,
-   "updated": "2026-12-15T11:00:00+0000"
+   "updated": "2026-12-15T15:17:25+0000"
   },
   {
    "id": "money-credit",
@@ -1744,7 +1744,7 @@
    "frequency": "M",
    "caveats": "The four indicators are released on different days, so their latest months can differ.",
    "original": false,
-   "updated": "2026-12-15T11:00:00+0100"
+   "updated": "2026-12-15T23:00:00+0100"
   },
   {
    "id": "national-employment-growth",
@@ -2211,7 +2211,7 @@
    "frequency": "M",
    "caveats": "The wage tracker row shows the current month of a forward-looking series.",
    "original": false,
-   "updated": "2026-12-14T21:55:40+0000"
+   "updated": "2026-12-16T00:53:49+0000"
   },
   {
    "id": "wealth-top10",

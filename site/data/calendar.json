@@ -1,41 +1,8 @@
 {
- "built_at": "2026-12-14T21:58:00Z",
- "from": "2026-12-14",
- "to": "2027-01-28",
+ "built_at": "2026-12-16T00:55:49Z",
+ "from": "2026-12-16",
+ "to": "2027-01-30",
  "events": [
-  {
-   "id": "2026-12-15-industrial-production",
-   "date": "2026-12-15",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "Industrial production, October",
-   "publisher": "Eurostat",
-   "tier": 2,
-   "datasets": [
-    "sts_inpr_m"
-   ],
-   "chart_ids": [
-    "industrial-production",
-    "monthly-activity-table"
-   ],
-   "period": "2026-10"
-  },
-  {
-   "id": "2026-12-15-energy",
-   "date": "2026-12-15",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "Monthly energy statistics",
-   "publisher": "Eurostat",
-   "tier": 3,
-   "datasets": [
-    "nrg_cb_gasm",
-    "nrg_cb_oilm",
-    "nrg_cb_em"
-   ],
-   "chart_ids": [],
-   "period": null
-  },
   {
    "id": "2026-12-16-trade",
    "date": "2026-12-16",
@@ -633,6 +600,34 @@
     "household-saving-rate"
    ],
    "period": "2026-Q3"
+  },
+  {
+   "id": "2027-01-29-gdp-preliminary-flash",
+   "date": "2027-01-29",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "GDP, preliminary flash estimate, Q4 2026",
+   "publisher": "Eurostat",
+   "tier": 1,
+   "datasets": [
+    "namq_10_gdp"
+   ],
+   "chart_ids": [
+    "gdp-growth",
+    "europe-at-a-glance",
+    "gdp-contributions",
+    "gdp-country-heatmap",
+    "gdp-level",
+    "gdp-level-countries",
+    "gdp-table",
+    "intl-gdp-growth",
+    "intl-gdp-level",
+    "intl-overview",
+    "real-wages",
+    "wage-growth",
+    "wages-table"
+   ],
+   "period": "2026-Q4"
   }
  ]
 }

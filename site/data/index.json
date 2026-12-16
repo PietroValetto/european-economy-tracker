@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built_at": "2026-12-15T12:52:34Z",
+ "built_at": "2026-12-16T00:52:49Z",
  "pages": [
   {
    "id": "gdp",
@@ -656,10 +656,10 @@
   {
    "id": "eur-usd",
    "label": "EUR/USD",
-   "value": 1.0754,
+   "value": 1.0733,
    "unit": "US$ per €",
-   "period": "2026-12-14",
-   "previous": 1.082,
+   "period": "2026-12-15",
+   "previous": 1.0754,
    "decimals": 4,
    "good_direction": "none",
    "chart_id": "eur-usd",
