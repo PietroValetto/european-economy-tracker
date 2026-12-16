@@ -122,31 +122,31 @@
  "ciss_de": {
   "last_fetched": "2026-12-16",
   "spec": "50005d0ead9c",
-  "updated": "2026-12-15T10:18:56+0000",
+  "updated": "2026-12-16T15:47:31+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/CISS/D.DE.Z0Z.4F.EC.SS_CIN.IDX?format=csvdata&detail=dataonly&startPeriod=2015-01-01"
  },
  "ciss_ea": {
   "last_fetched": "2026-12-16",
   "spec": "2a9a4dfa98f7",
-  "updated": "2026-12-15T10:18:56+0000",
+  "updated": "2026-12-16T15:47:31+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/CISS/D.U2.Z0Z.4F.EC.SS_CIN.IDX?format=csvdata&detail=dataonly&startPeriod=1999-01-01"
  },
  "ciss_es": {
   "last_fetched": "2026-12-16",
   "spec": "26e8a6df90a2",
-  "updated": "2026-12-15T10:18:56+0000",
+  "updated": "2026-12-16T15:47:31+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/CISS/D.ES.Z0Z.4F.EC.SS_CIN.IDX?format=csvdata&detail=dataonly&startPeriod=2015-01-01"
  },
  "ciss_fr": {
   "last_fetched": "2026-12-16",
   "spec": "ab3bf5d68eb5",
-  "updated": "2026-12-15T10:18:56+0000",
+  "updated": "2026-12-16T15:47:31+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/CISS/D.FR.Z0Z.4F.EC.SS_CIN.IDX?format=csvdata&detail=dataonly&startPeriod=2015-01-01"
  },
  "ciss_it": {
   "last_fetched": "2026-12-16",
   "spec": "78815103e7ee",
-  "updated": "2026-12-15T10:18:56+0000",
+  "updated": "2026-12-16T15:47:31+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/CISS/D.IT.Z0Z.4F.EC.SS_CIN.IDX?format=csvdata&detail=dataonly&startPeriod=2015-01-01"
  },
  "comp_employees": {
@@ -158,13 +158,13 @@
  "construction_mom": {
   "last_fetched": "2026-12-16",
   "spec": "5cdbb8f7aa3f",
-  "updated": "2026-12-15T23:00:00+0100",
+  "updated": "2026-12-16T11:00:00+0100",
   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_copr_m?geo=EA21&indic_bt=PRD&nace_r2=F&s_adj=SCA&unit=PCH_PRE&sinceTimePeriod=2000-01&format=JSON&lang=EN"
  },
  "construction_yoy": {
   "last_fetched": "2026-12-16",
   "spec": "aea1c7b6177b",
-  "updated": "2026-12-15T23:00:00+0100",
+  "updated": "2026-12-16T11:00:00+0100",
   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_copr_m?geo=EA21&indic_bt=PRD&nace_r2=F&s_adj=CA&unit=PCH_SM&sinceTimePeriod=2000-01&format=JSON&lang=EN"
  },
  "de_employment": {
@@ -1196,19 +1196,19 @@
  "eurusd": {
   "last_fetched": "2026-12-16",
   "spec": "d3ec5c8a5220",
-  "updated": "2026-12-15T14:57:03+0000",
+  "updated": "2026-12-16T14:56:57+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&detail=dataonly&startPeriod=1999-01-01"
  },
  "ewt_smoothed": {
   "last_fetched": "2026-12-16",
   "spec": "86bbfd7bbc88",
-  "updated": "2026-12-16T00:53:49+0000",
+  "updated": "2026-12-16T15:54:53+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/EWT/M.U2.N.WT.INWS._T.4F0.GY?format=csvdata&detail=dataonly"
  },
  "ewt_unsmoothed": {
   "last_fetched": "2026-12-16",
   "spec": "058d9f23da56",
-  "updated": "2026-12-16T00:53:51+0000",
+  "updated": "2026-12-16T15:54:56+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/EWT/M.U2.N.WT.INWR._T.4F0.GY?format=csvdata&detail=dataonly"
  },
  "fis_balance_a__AT": {
@@ -1868,7 +1868,7 @@
  "fwd_1y": {
   "last_fetched": "2026-12-16",
   "spec": "30b9f7e00192",
-  "updated": "2026-12-15T11:00:00+0000",
+  "updated": "2026-12-16T11:00:00+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.IF_1Y?format=csvdata&detail=dataonly&startPeriod=2019-01-01"
  },
  "fwd_2y": {
@@ -1880,7 +1880,7 @@
  "fwd_6m": {
   "last_fetched": "2026-12-16",
   "spec": "17d427106b4c",
-  "updated": "2026-12-15T11:00:00+0000",
+  "updated": "2026-12-16T11:00:00+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.IF_6M?format=csvdata&detail=dataonly&startPeriod=2019-01-01"
  },
  "gdp_comp_qoq__B1GQ": {
@@ -2990,31 +2990,31 @@
  "intl_ea_trade__BAL_RT": {
   "last_fetched": "2026-12-16",
   "spec": "c867eee1f8f1",
-  "updated": "2026-11-13T11:00:00+0100",
+  "updated": "2026-12-16T11:00:00+0100",
   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_etea_m?geo=EA21&partner=EXT_EA21&indic=ET-T&unit=MIO-EUR-SA&stk_flow=BAL_RT&stk_flow=EXP&stk_flow=IMP&sinceTimePeriod=2002-01&format=JSON&lang=EN"
  },
  "intl_ea_trade__EXP": {
   "last_fetched": "2026-12-16",
   "spec": "c867eee1f8f1",
-  "updated": "2026-11-13T11:00:00+0100",
+  "updated": "2026-12-16T11:00:00+0100",
   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_etea_m?geo=EA21&partner=EXT_EA21&indic=ET-T&unit=MIO-EUR-SA&stk_flow=BAL_RT&stk_flow=EXP&stk_flow=IMP&sinceTimePeriod=2002-01&format=JSON&lang=EN"
  },
  "intl_ea_trade__IMP": {
   "last_fetched": "2026-12-16",
   "spec": "c867eee1f8f1",
-  "updated": "2026-11-13T11:00:00+0100",
+  "updated": "2026-12-16T11:00:00+0100",
   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_etea_m?geo=EA21&partner=EXT_EA21&indic=ET-T&unit=MIO-EUR-SA&stk_flow=BAL_RT&stk_flow=EXP&stk_flow=IMP&sinceTimePeriod=2002-01&format=JSON&lang=EN"
  },
  "ip_mom": {
   "last_fetched": "2026-12-16",
   "spec": "dfed60bdb568",
-  "updated": "2026-12-15T23:00:00+0100",
+  "updated": "2026-12-16T11:00:00+0100",
   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?geo=EA21&indic_bt=PRD&nace_r2=B-D&s_adj=SCA&unit=PCH_PRE&sinceTimePeriod=1991-01&format=JSON&lang=EN"
  },
  "ip_yoy": {
   "last_fetched": "2026-12-16",
   "spec": "ea0f46a45c2c",
-  "updated": "2026-12-15T23:00:00+0100",
+  "updated": "2026-12-16T11:00:00+0100",
   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?geo=EA21&indic_bt=PRD&nace_r2=B-D&s_adj=CA&unit=PCH_SM&sinceTimePeriod=1991-01&format=JSON&lang=EN"
  },
  "it_employment": {
@@ -3032,7 +3032,7 @@
  "job_vacancy_rate": {
   "last_fetched": "2026-12-16",
   "spec": "e842fcc00451",
-  "updated": "2026-11-19T11:00:00+0100",
+  "updated": "2026-12-16T11:00:00+0100",
   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/jvs_q_r21?geo=EA21&nace_r2_1=B-T&sizeclas=TOTAL&s_adj=SA&indic_em=JVR&format=JSON&lang=EN"
  },
  "labour_slack__NSEEK_AVL": {
@@ -3308,7 +3308,7 @@
  "neer_daily": {
   "last_fetched": "2026-12-16",
   "spec": "ac31a0d9b8f1",
-  "updated": "2026-12-15T15:17:25+0000",
+  "updated": "2026-12-16T15:19:15+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.E03.EUR.EN00.A?format=csvdata&detail=dataonly&startPeriod=2024-01-01"
  },
  "negotiated_wages": {
@@ -3446,25 +3446,25 @@
  "retail_mom": {
   "last_fetched": "2026-12-16",
   "spec": "e5cbb05f4bae",
-  "updated": "2026-12-12T11:00:00+0100",
+  "updated": "2026-12-16T11:00:00+0100",
   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_trtu_m?geo=EA21&indic_bt=VOL_SLS&nace_r2=G47&s_adj=SCA&unit=PCH_PRE&sinceTimePeriod=2000-01&format=JSON&lang=EN"
  },
  "retail_yoy": {
   "last_fetched": "2026-12-16",
   "spec": "3a2c9bca410c",
-  "updated": "2026-12-12T11:00:00+0100",
+  "updated": "2026-12-16T11:00:00+0100",
   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_trtu_m?geo=EA21&indic_bt=VOL_SLS&nace_r2=G47&s_adj=CA&unit=PCH_SM&sinceTimePeriod=2000-01&format=JSON&lang=EN"
  },
  "services_mom": {
   "last_fetched": "2026-12-16",
   "spec": "caf459f54c6d",
-  "updated": "2026-12-09T11:00:00+0100",
+  "updated": "2026-12-16T11:00:00+0100",
   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_setu_m?geo=EA21&indic_bt=NETTUR&nace_r2=H-N_X_K&s_adj=SCA&unit=PCH_PRE&sinceTimePeriod=2000-01&format=JSON&lang=EN"
  },
  "services_yoy": {
   "last_fetched": "2026-12-16",
   "spec": "27bad19b1225",
-  "updated": "2026-12-09T11:00:00+0100",
+  "updated": "2026-12-16T11:00:00+0100",
   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_setu_m?geo=EA21&indic_bt=NETTUR&nace_r2=H-N_X_K&s_adj=CA&unit=PCH_SM&sinceTimePeriod=2000-01&format=JSON&lang=EN"
  },
  "spf_hicp_1y": {
@@ -3782,19 +3782,19 @@
  "yc_aaa_10y": {
   "last_fetched": "2026-12-16",
   "spec": "0d18af3cb3e2",
-  "updated": "2026-12-15T11:00:00+0000",
+  "updated": "2026-12-16T11:00:00+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y?format=csvdata&detail=dataonly&startPeriod=2004-09-01"
  },
  "yc_aaa_2y": {
   "last_fetched": "2026-12-16",
   "spec": "0f25c182d5f6",
-  "updated": "2026-12-15T11:00:00+0000",
+  "updated": "2026-12-16T11:00:00+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y?format=csvdata&detail=dataonly&startPeriod=2004-09-01"
  },
  "yc_all_10y": {
   "last_fetched": "2026-12-16",
   "spec": "766bcc8fa031",
-  "updated": "2026-12-15T11:00:00+0000",
+  "updated": "2026-12-16T11:00:00+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_C.SV_C_YM.SR_10Y?format=csvdata&detail=dataonly&startPeriod=2024-01-01"
  }
 }
