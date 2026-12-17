@@ -1,56 +1,8 @@
 {
- "built_at": "2026-12-16T15:58:17Z",
- "from": "2026-12-16",
- "to": "2027-01-30",
+ "built_at": "2026-12-17T11:32:33Z",
+ "from": "2026-12-17",
+ "to": "2027-01-31",
  "events": [
-  {
-   "id": "2026-12-16-trade",
-   "date": "2026-12-16",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "International trade in goods, October",
-   "publisher": "Eurostat",
-   "tier": 2,
-   "datasets": [
-    "ext_st_eu27_2020sitc"
-   ],
-   "chart_ids": [],
-   "period": "2026-10"
-  },
-  {
-   "id": "2026-12-16-job-vacancies",
-   "date": "2026-12-16",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "Job vacancies, Q3 2026",
-   "publisher": "Eurostat",
-   "tier": 2,
-   "datasets": [
-    "jvs_q_r21"
-   ],
-   "chart_ids": [
-    "job-vacancy-rate",
-    "beveridge-curve",
-    "labour-rates-table"
-   ],
-   "period": "2026-Q3"
-  },
-  {
-   "id": "2026-12-16-bankruptcies",
-   "date": "2026-12-16",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "Business registrations and bankruptcies",
-   "publisher": "Eurostat",
-   "tier": 3,
-   "datasets": [
-    "sts_rb_q"
-   ],
-   "chart_ids": [
-    "business-demography"
-   ],
-   "period": null
-  },
   {
    "id": "2026-12-17-hicp-final",
    "date": "2026-12-17",

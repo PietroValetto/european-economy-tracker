@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built_at": "2026-12-16T23:09:30Z",
+ "built_at": "2026-12-17T11:24:06Z",
  "pages": [
   {
    "id": "gdp",
@@ -612,7 +612,7 @@
    "good_direction": "none",
    "chart_id": "hicp-headline-core",
    "page": "inflation",
-   "flag": "e"
+   "flag": null
   },
   {
    "id": "hicp-core",
@@ -625,7 +625,7 @@
    "good_direction": "none",
    "chart_id": "hicp-headline-core",
    "page": "inflation",
-   "flag": "e"
+   "flag": null
   },
   {
    "id": "dfr",
@@ -643,9 +643,9 @@
   {
    "id": "yield-10y",
    "label": "10-year yield (AAA)",
-   "value": 3.16,
+   "value": 3.15,
    "unit": "%",
-   "period": "2026-12-15",
+   "period": "2026-12-16",
    "previous": 3.16,
    "decimals": 2,
    "good_direction": "none",
