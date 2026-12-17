@@ -404,7 +404,7 @@
    "frequency": "D",
    "caveats": "€STR trades a few basis points below the deposit rate because of excess liquidity.",
    "original": false,
-   "updated": "2026-12-17T07:05:08+0000"
+   "updated": "2026-12-17T14:53:56+0000"
   },
   {
    "id": "eur-usd",
@@ -421,7 +421,7 @@
    "frequency": "D",
    "caveats": "A rise means a stronger euro.",
    "original": false,
-   "updated": "2026-12-16T14:56:57+0000"
+   "updated": "2026-12-17T15:03:27+0000"
   },
   {
    "id": "euro-effective-rate",
@@ -1695,7 +1695,7 @@
    "frequency": "M",
    "caveats": "",
    "original": false,
-   "updated": "2026-12-17T11:04:41+0000"
+   "updated": "2026-12-17T15:17:05+0000"
   },
   {
    "id": "money-credit",
@@ -1847,7 +1847,7 @@
    "frequency": "D",
    "caveats": "Since March 2024 the MRO-DFR spread is 15 basis points; the DFR is the policy rate.",
    "original": false,
-   "updated": "2026-12-17T07:05:08+0000"
+   "updated": "2026-12-17T14:53:56+0000"
   },
   {
    "id": "productivity",
@@ -1886,7 +1886,7 @@
    "frequency": "D",
    "caveats": "A rough proxy. Market-implied ECB paths (€STR OIS, Euribor and €STR futures) are licensed data and are not used.",
    "original": false,
-   "updated": "2026-12-17T11:04:41+0000"
+   "updated": "2026-12-17T14:53:56+0000"
   },
   {
    "id": "real-wages",
@@ -2008,7 +2008,7 @@
    "frequency": "Q",
    "caveats": "A survey of assumptions, quarterly; not market pricing.",
    "original": false,
-   "updated": "2026-10-30T08:50:00+0000"
+   "updated": "2026-12-17T14:53:56+0000"
   },
   {
    "id": "spreads-vs-bund",
@@ -2042,7 +2042,7 @@
    "frequency": "A",
    "caveats": "",
    "original": false,
-   "updated": "2026-09-10T13:48:39+0000"
+   "updated": "2026-12-17T14:45:00+0000"
   },
   {
    "id": "staff-projections-inflation",
@@ -2059,7 +2059,7 @@
    "frequency": "A",
    "caveats": "Projections are conditional on market assumptions for rates, oil and the exchange rate at the cut-off date.",
    "original": false,
-   "updated": "2026-09-10T13:48:39+0000"
+   "updated": "2026-12-17T14:45:00+0000"
   },
   {
    "id": "target2-balances",

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built_at": "2026-12-17T11:24:06Z",
+ "built_at": "2026-12-17T20:40:02Z",
  "pages": [
   {
    "id": "gdp",
@@ -630,10 +630,10 @@
   {
    "id": "dfr",
    "label": "ECB deposit rate",
-   "value": 2.5,
+   "value": 2.75,
    "unit": "%",
-   "period": "2026-09-16",
-   "previous": 2.25,
+   "period": "2026-12-23",
+   "previous": 2.5,
    "decimals": 2,
    "good_direction": "none",
    "chart_id": "policy-rates",
@@ -656,10 +656,10 @@
   {
    "id": "eur-usd",
    "label": "EUR/USD",
-   "value": 1.0704,
+   "value": 1.0711,
    "unit": "US$ per €",
-   "period": "2026-12-16",
-   "previous": 1.0733,
+   "period": "2026-12-17",
+   "previous": 1.0704,
    "decimals": 4,
    "good_direction": "none",
    "chart_id": "eur-usd",
