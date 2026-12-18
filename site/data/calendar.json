@@ -1,100 +1,8 @@
 {
- "built_at": "2026-12-17T11:32:33Z",
- "from": "2026-12-17",
- "to": "2027-01-31",
+ "built_at": "2026-12-18T11:00:40Z",
+ "from": "2026-12-18",
+ "to": "2027-02-01",
  "events": [
-  {
-   "id": "2026-12-17-hicp-final",
-   "date": "2026-12-17",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "Inflation (HICP), final, November",
-   "publisher": "Eurostat",
-   "tier": 2,
-   "datasets": [
-    "prc_hicp_minr",
-    "prc_hicp_ctr",
-    "prc_hicp_ct",
-    "prc_hicp_fpd",
-    "prc_hicp_inw",
-    "HICP"
-   ],
-   "chart_ids": [
-    "hicp-headline-core",
-    "ecb-underlying",
-    "europe-at-a-glance",
-    "hicp-administered",
-    "hicp-bank",
-    "hicp-components",
-    "hicp-constant-tax",
-    "hicp-contributions",
-    "hicp-countries",
-    "hicp-country-heatmap",
-    "intl-inflation",
-    "intl-overview",
-    "intl-real-policy-rates",
-    "real-wages",
-    "wages-table",
-    "hicp-flash-final",
-    "hicp-3m-annualised"
-   ],
-   "period": "2026-11"
-  },
-  {
-   "id": "2026-12-17-labour-costs",
-   "date": "2026-12-17",
-   "time": "11:00",
-   "tz": "Europe/Brussels",
-   "title": "Labour cost index, Q3 2026",
-   "publisher": "Eurostat",
-   "tier": 2,
-   "datasets": [
-    "lc_lci_r2_q",
-    "ei_lmlc_q"
-   ],
-   "chart_ids": [
-    "labour-cost-index",
-    "wage-growth",
-    "wages-table"
-   ],
-   "period": "2026-Q3"
-  },
-  {
-   "id": "2026-12-17-ecb-decision",
-   "date": "2026-12-17",
-   "time": "14:15",
-   "tz": "Europe/Brussels",
-   "title": "ECB monetary policy decision (press conference 14:45)",
-   "publisher": "ECB",
-   "tier": 1,
-   "datasets": [
-    "FM"
-   ],
-   "chart_ids": [
-    "policy-rates",
-    "estr-vs-dfr",
-    "rate-path-forwards",
-    "spf-rate-path"
-   ],
-   "period": null
-  },
-  {
-   "id": "2026-12-17-ecb-projections",
-   "date": "2026-12-17",
-   "time": "14:45",
-   "tz": "Europe/Brussels",
-   "title": "Eurosystem staff macroeconomic projections",
-   "publisher": "ECB",
-   "tier": 2,
-   "datasets": [
-    "MPD"
-   ],
-   "chart_ids": [
-    "staff-projections-growth",
-    "staff-projections-inflation"
-   ],
-   "period": null
-  },
   {
    "id": "2026-12-18-balance-of-payments",
    "date": "2026-12-18",
@@ -580,6 +488,45 @@
     "wages-table"
    ],
    "period": "2026-Q4"
+  },
+  {
+   "id": "2027-02-01-unemployment",
+   "date": "2027-02-01",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Unemployment, December 2026",
+   "publisher": "Eurostat",
+   "tier": 1,
+   "datasets": [
+    "une_rt_m"
+   ],
+   "chart_ids": [
+    "unemployment-rate",
+    "beveridge-curve",
+    "europe-at-a-glance",
+    "intl-overview",
+    "intl-unemployment",
+    "labour-rates-table",
+    "sahm-rule",
+    "unemployment-countries"
+   ],
+   "period": "2026-12"
+  },
+  {
+   "id": "2027-02-01-energy",
+   "date": "2027-02-01",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Monthly energy statistics",
+   "publisher": "Eurostat",
+   "tier": 3,
+   "datasets": [
+    "nrg_cb_gasm",
+    "nrg_cb_oilm",
+    "nrg_cb_em"
+   ],
+   "chart_ids": [],
+   "period": null
   }
  ]
 }
