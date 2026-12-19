@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built_at": "2026-12-18T20:39:47Z",
+ "built_at": "2026-12-19T10:26:03Z",
  "pages": [
   {
    "id": "gdp",
@@ -740,5 +740,20 @@
   "NL",
   "PL"
  ],
- "failed": []
+ "failed": [
+  {
+   "id": "it_employment",
+   "error": "FetchError: network error: URLError(TimeoutError('timed out'))",
+   "chart_ids": [
+    "national-employment-growth"
+   ]
+  },
+  {
+   "id": "it_unemployment_rate",
+   "error": "FetchError: network error: URLError(TimeoutError('timed out'))",
+   "chart_ids": [
+    "national-unemployment-rates"
+   ]
+  }
+ ]
 }
