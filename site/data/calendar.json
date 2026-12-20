@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-19T10:37:30Z",
- "from": "2026-12-19",
- "to": "2027-02-02",
+ "built_at": "2026-12-20T10:35:41Z",
+ "from": "2026-12-20",
+ "to": "2027-02-03",
  "events": [
   {
    "id": "2026-12-21-consumer-confidence-flash",
@@ -529,6 +529,34 @@
     "hicp-3m-annualised"
    ],
    "period": "2027-01"
+  },
+  {
+   "id": "2027-02-03-building-permits",
+   "date": "2027-02-03",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Building permits",
+   "publisher": "Eurostat",
+   "tier": 3,
+   "datasets": [
+    "sts_cobp_m"
+   ],
+   "chart_ids": [],
+   "period": null
+  },
+  {
+   "id": "2027-02-03-industrial-turnover",
+   "date": "2027-02-03",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Industrial turnover",
+   "publisher": "Eurostat",
+   "tier": 3,
+   "datasets": [
+    "sts_intv_m"
+   ],
+   "chart_ids": [],
+   "period": null
   }
  ]
 }
