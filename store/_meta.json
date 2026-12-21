@@ -140,13 +140,13 @@
  "ciss_fr": {
   "last_fetched": "2026-12-21",
   "spec": "ab3bf5d68eb5",
-  "updated": "2026-12-18T11:27:15+0000",
+  "updated": "2026-12-21T11:33:09+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/CISS/D.FR.Z0Z.4F.EC.SS_CIN.IDX?format=csvdata&detail=dataonly&startPeriod=2015-01-01"
  },
  "ciss_it": {
   "last_fetched": "2026-12-21",
   "spec": "78815103e7ee",
-  "updated": "2026-12-18T11:27:15+0000",
+  "updated": "2026-12-21T11:33:09+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/CISS/D.IT.Z0Z.4F.EC.SS_CIN.IDX?format=csvdata&detail=dataonly&startPeriod=2015-01-01"
  },
  "comp_employees": {
@@ -1196,7 +1196,7 @@
  "eurusd": {
   "last_fetched": "2026-12-21",
   "spec": "d3ec5c8a5220",
-  "updated": "2026-12-18T14:57:00+0000",
+  "updated": "2026-12-21T14:57:09+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&detail=dataonly&startPeriod=1999-01-01"
  },
  "ewt_smoothed": {
@@ -1880,7 +1880,7 @@
  "fwd_6m": {
   "last_fetched": "2026-12-21",
   "spec": "17d427106b4c",
-  "updated": "2026-12-18T11:00:00+0000",
+  "updated": "2026-12-21T11:00:00+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.IF_6M?format=csvdata&detail=dataonly&startPeriod=2019-01-01"
  },
  "gdp_comp_qoq__B1GQ": {
@@ -3320,7 +3320,7 @@
  "neer_daily": {
   "last_fetched": "2026-12-21",
   "spec": "ac31a0d9b8f1",
-  "updated": "2026-12-18T15:14:57+0000",
+  "updated": "2026-12-21T15:16:23+0000",
   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.E03.EUR.EN00.A?format=csvdata&detail=dataonly&startPeriod=2024-01-01"
  },
  "negotiated_wages": {
