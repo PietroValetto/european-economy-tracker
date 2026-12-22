@@ -20,7 +20,7 @@
    "frequency": "Q",
    "caveats": "The vacancy rate covers firms in industry, construction and services; the unemployment rate covers the whole labour force.",
    "original": true,
-   "updated": "2026-12-18T23:00:00+0100"
+   "updated": "2026-12-22T11:00:00+0100"
   },
   {
    "id": "bls-firms",
@@ -139,7 +139,7 @@
    "frequency": "M",
    "caveats": "Construction is volatile and weather-dependent; the first estimate is often revised.",
    "original": false,
-   "updated": "2026-12-18T11:00:00+0100"
+   "updated": "2026-12-22T11:00:00+0100"
   },
   {
    "id": "consumer-price-expectations",
@@ -190,7 +190,7 @@
    "frequency": "M",
    "caveats": "Monthly balance of payments data are revised substantially; the 12-month sum removes seasonality but not revisions.",
    "original": true,
-   "updated": "2026-12-18T11:00:00+0100"
+   "updated": "2026-12-21T23:00:00+0100"
   },
   {
    "id": "ea-exports-imports",
@@ -404,7 +404,7 @@
    "frequency": "D",
    "caveats": "€STR trades a few basis points below the deposit rate because of excess liquidity.",
    "original": false,
-   "updated": "2026-12-21T07:05:32+0000"
+   "updated": "2026-12-22T07:05:04+0000"
   },
   {
    "id": "eur-usd",
@@ -480,7 +480,7 @@
    "frequency": "M",
    "caveats": "Columns refer to different periods (quarterly, monthly, annual); read across a row with care.",
    "original": false,
-   "updated": "2026-12-18T23:00:00+0100"
+   "updated": "2026-12-22T11:00:00+0100"
   },
   {
    "id": "eurosystem-balance-sheet",
@@ -799,7 +799,7 @@
    "frequency": "A",
    "caveats": "An original indicator. Debt is at nominal (face) value and interest on an accrual basis, so the ratio is an approximation of the average coupon; the euro area GDP is EA21, its debt and interest the EDP aggregate.",
    "original": true,
-   "updated": "2026-12-18T11:00:00+0100"
+   "updated": "2026-12-22T11:00:00+0100"
   },
   {
    "id": "gov-forecast-debt",
@@ -916,7 +916,7 @@
    "frequency": "A",
    "caveats": "An original indicator, not an official measure. The relevant rate for debt dynamics is the effective (implicit) interest rate on the whole stock, which moves far more slowly than the 10-year yield; use this chart for direction, not to compute debt paths.",
    "original": true,
-   "updated": "2026-12-18T11:00:00+0100"
+   "updated": "2026-12-22T11:00:00+0100"
   },
   {
    "id": "gov-revenue-expenditure",
@@ -1436,7 +1436,7 @@
    "frequency": "M",
    "caveats": "National definitions differ: inflation is the HICP for the euro area and national CPIs elsewhere; China's GDP and CPI are official figures with a different methodology.",
    "original": false,
-   "updated": "2026-12-18T23:00:00+0100"
+   "updated": "2026-12-22T11:00:00+0100"
   },
   {
    "id": "intl-policy-rates",
@@ -1502,7 +1502,7 @@
    "frequency": "M",
    "caveats": "The UK figure is a three-month average and arrives later. China publishes no comparable rate.",
    "original": false,
-   "updated": "2026-12-18T23:00:00+0100"
+   "updated": "2026-12-22T11:00:00+0100"
   },
   {
    "id": "job-quality",
@@ -1612,7 +1612,7 @@
    "frequency": "M",
    "caveats": "Rows end in different months or quarters; each label states its period.",
    "original": false,
-   "updated": "2026-12-18T23:00:00+0100"
+   "updated": "2026-12-22T11:00:00+0100"
   },
   {
    "id": "labour-slack",
@@ -1695,7 +1695,7 @@
    "frequency": "M",
    "caveats": "",
    "original": false,
-   "updated": "2026-12-21T15:16:23+0000"
+   "updated": "2026-12-22T11:00:00+0000"
   },
   {
    "id": "money-credit",
@@ -1744,7 +1744,7 @@
    "frequency": "M",
    "caveats": "The four indicators are released on different days, so their latest months can differ.",
    "original": false,
-   "updated": "2026-12-18T11:00:00+0100"
+   "updated": "2026-12-22T11:00:00+0100"
   },
   {
    "id": "national-employment-growth",
@@ -1847,7 +1847,7 @@
    "frequency": "D",
    "caveats": "Since March 2024 the MRO-DFR spread is 15 basis points; the DFR is the policy rate.",
    "original": false,
-   "updated": "2026-12-21T07:05:32+0000"
+   "updated": "2026-12-22T07:05:04+0000"
   },
   {
    "id": "productivity",
@@ -1935,7 +1935,7 @@
    "frequency": "M",
    "caveats": "Retail covers about a third of household consumption; it excludes cars, fuel stations are included.",
    "original": false,
-   "updated": "2026-12-18T11:00:00+0100"
+   "updated": "2026-12-22T11:00:00+0100"
   },
   {
    "id": "sahm-rule",
@@ -1952,7 +1952,7 @@
    "frequency": "M",
    "caveats": "A house application of Claudia Sahm's US rule, not an official indicator. Monthly unemployment is revised, which can move the indicator after the fact.",
    "original": true,
-   "updated": "2026-12-18T23:00:00+0100"
+   "updated": "2026-12-22T11:00:00+0100"
   },
   {
    "id": "sentiment-components",
@@ -1986,7 +1986,7 @@
    "frequency": "M",
    "caveats": "Turnover is in current prices: part of the growth is inflation. Eurostat publishes no euro area volume index for services. The latest month is often flagged i (see Eurostat metadata).",
    "original": false,
-   "updated": "2026-12-18T11:00:00+0100"
+   "updated": "2026-12-21T23:00:00+0100"
   },
   {
    "id": "spf-rate-path",
@@ -2093,7 +2093,7 @@
    "frequency": "M",
    "caveats": "Spain's rate is structurally higher; compare changes rather than levels across countries.",
    "original": false,
-   "updated": "2026-12-18T23:00:00+0100"
+   "updated": "2026-12-22T11:00:00+0100"
   },
   {
    "id": "unemployment-rate",
@@ -2110,7 +2110,7 @@
    "frequency": "M",
    "caveats": "Youth unemployment rates are high partly because many young people are students and not in the labour force: the denominator is small.",
    "original": false,
-   "updated": "2026-12-18T23:00:00+0100"
+   "updated": "2026-12-22T11:00:00+0100"
   },
   {
    "id": "unit-labour-costs",

@@ -1,20 +1,8 @@
 {
- "built_at": "2026-12-21T13:08:11Z",
- "from": "2026-12-21",
- "to": "2027-02-04",
+ "built_at": "2026-12-22T12:55:13Z",
+ "from": "2026-12-22",
+ "to": "2027-02-05",
  "events": [
-  {
-   "id": "2026-12-21-consumer-confidence-flash",
-   "date": "2026-12-21",
-   "time": "16:00",
-   "tz": "Europe/Brussels",
-   "title": "Consumer confidence, flash estimate, December",
-   "publisher": "European Commission",
-   "tier": 2,
-   "datasets": [],
-   "chart_ids": [],
-   "period": "2026-12"
-  },
   {
    "id": "2027-01-06-hicp-flash",
    "date": "2027-01-06",
@@ -590,6 +578,37 @@
     "spf-rate-path"
    ],
    "period": null
+  },
+  {
+   "id": "2027-02-05-retail-trade",
+   "date": "2027-02-05",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Retail trade, December 2026",
+   "publisher": "Eurostat",
+   "tier": 2,
+   "datasets": [
+    "sts_trtu_m"
+   ],
+   "chart_ids": [
+    "monthly-activity-table",
+    "retail-sales"
+   ],
+   "period": "2026-12"
+  },
+  {
+   "id": "2027-02-05-import-prices",
+   "date": "2027-02-05",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Industrial import prices, December 2026",
+   "publisher": "Eurostat",
+   "tier": 3,
+   "datasets": [
+    "sts_inpi_m"
+   ],
+   "chart_ids": [],
+   "period": "2026-12"
   }
  ]
 }
