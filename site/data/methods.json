@@ -421,7 +421,7 @@
    "frequency": "D",
    "caveats": "A rise means a stronger euro.",
    "original": false,
-   "updated": "2026-12-21T14:57:09+0000"
+   "updated": "2026-12-22T14:57:08+0000"
   },
   {
    "id": "euro-effective-rate",
@@ -497,7 +497,7 @@
    "frequency": "W",
    "caveats": "Quarter-end revaluations of gold and foreign currency cause small jumps.",
    "original": false,
-   "updated": "2026-12-15T16:01:13+0000"
+   "updated": "2026-12-22T14:26:22+0000"
   },
   {
    "id": "fiscal-table",
@@ -1695,7 +1695,7 @@
    "frequency": "M",
    "caveats": "",
    "original": false,
-   "updated": "2026-12-22T11:00:00+0000"
+   "updated": "2026-12-22T14:57:08+0000"
   },
   {
    "id": "money-credit",
@@ -1886,7 +1886,7 @@
    "frequency": "D",
    "caveats": "A rough proxy. Market-implied ECB paths (€STR OIS, Euribor and €STR futures) are licensed data and are not used.",
    "original": false,
-   "updated": "2026-12-21T11:00:00+0000"
+   "updated": "2026-12-22T11:00:00+0000"
   },
   {
    "id": "real-wages",
@@ -2245,7 +2245,7 @@
    "frequency": "D",
    "caveats": "",
    "original": false,
-   "updated": "2026-12-21T11:00:00+0000"
+   "updated": "2026-12-22T11:00:00+0000"
   },
   {
    "id": "yields-aaa",
@@ -2262,7 +2262,7 @@
    "frequency": "D",
    "caveats": "A fitted curve, not a single bond. The AAA set changes when ratings change.",
    "original": false,
-   "updated": "2026-12-21T11:00:00+0000"
+   "updated": "2026-12-22T11:00:00+0000"
   },
   {
    "id": "yields-by-country",
