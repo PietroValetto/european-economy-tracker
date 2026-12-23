@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built_at": "2026-12-23T11:57:01Z",
+ "built_at": "2026-12-23T21:24:56Z",
  "pages": [
   {
    "id": "gdp",
@@ -656,10 +656,10 @@
   {
    "id": "eur-usd",
    "label": "EUR/USD",
-   "value": 1.069,
+   "value": 1.0678,
    "unit": "US$ per €",
-   "period": "2026-12-22",
-   "previous": 1.0707,
+   "period": "2026-12-23",
+   "previous": 1.069,
    "decimals": 4,
    "good_direction": "none",
    "chart_id": "eur-usd",
@@ -746,7 +746,6 @@
    "error": "FetchError: HTTP 503",
    "chart_ids": [
     "intl-inflation",
-    "intl-overview",
     "intl-real-policy-rates"
    ]
   },
@@ -754,7 +753,6 @@
    "id": "bis_policy_rate",
    "error": "FetchError: HTTP 503",
    "chart_ids": [
-    "intl-overview",
     "intl-policy-rates",
     "intl-real-policy-rates"
    ]

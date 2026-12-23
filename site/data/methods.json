@@ -421,7 +421,7 @@
    "frequency": "D",
    "caveats": "A rise means a stronger euro.",
    "original": false,
-   "updated": "2026-12-22T14:57:08+0000"
+   "updated": "2026-12-23T14:57:03+0000"
   },
   {
    "id": "euro-effective-rate",
@@ -1695,7 +1695,7 @@
    "frequency": "M",
    "caveats": "",
    "original": false,
-   "updated": "2026-12-23T11:00:00+0000"
+   "updated": "2026-12-23T15:20:30+0000"
   },
   {
    "id": "money-credit",
