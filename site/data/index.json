@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built_at": "2026-12-22T21:36:24Z",
+ "built_at": "2026-12-23T11:57:01Z",
  "pages": [
   {
    "id": "gdp",
@@ -643,10 +643,10 @@
   {
    "id": "yield-10y",
    "label": "10-year yield (AAA)",
-   "value": 3.26,
+   "value": 3.28,
    "unit": "%",
-   "period": "2026-12-21",
-   "previous": 3.24,
+   "period": "2026-12-22",
+   "previous": 3.26,
    "decimals": 2,
    "good_direction": "none",
    "chart_id": "yields-aaa",
@@ -740,5 +740,31 @@
   "NL",
   "PL"
  ],
- "failed": []
+ "failed": [
+  {
+   "id": "bis_cpi",
+   "error": "FetchError: HTTP 503",
+   "chart_ids": [
+    "intl-inflation",
+    "intl-overview",
+    "intl-real-policy-rates"
+   ]
+  },
+  {
+   "id": "bis_policy_rate",
+   "error": "FetchError: HTTP 503",
+   "chart_ids": [
+    "intl-overview",
+    "intl-policy-rates",
+    "intl-real-policy-rates"
+   ]
+  },
+  {
+   "id": "bis_usd",
+   "error": "FetchError: HTTP 503",
+   "chart_ids": [
+    "intl-fx-usd"
+   ]
+  }
+ ]
 }
