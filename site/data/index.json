@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built_at": "2026-12-24T12:03:13Z",
+ "built_at": "2026-12-24T21:22:12Z",
  "pages": [
   {
    "id": "gdp",
@@ -656,10 +656,10 @@
   {
    "id": "eur-usd",
    "label": "EUR/USD",
-   "value": 1.0678,
+   "value": 1.0695,
    "unit": "US$ per €",
-   "period": "2026-12-23",
-   "previous": 1.069,
+   "period": "2026-12-24",
+   "previous": 1.0678,
    "decimals": 4,
    "good_direction": "none",
    "chart_id": "eur-usd",
@@ -746,7 +746,6 @@
    "error": "FetchError: HTTP 503",
    "chart_ids": [
     "intl-inflation",
-    "intl-overview",
     "intl-real-policy-rates"
    ]
   },
@@ -754,7 +753,6 @@
    "id": "bis_policy_rate",
    "error": "FetchError: HTTP 503",
    "chart_ids": [
-    "intl-overview",
     "intl-policy-rates",
     "intl-real-policy-rates"
    ]
@@ -769,18 +767,12 @@
   {
    "id": "ec_fc_balance",
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "chart_ids": [
-    "fiscal-table",
-    "gov-forecast-deficit"
-   ]
+   "chart_ids": []
   },
   {
    "id": "ec_fc_debt",
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "chart_ids": [
-    "fiscal-table",
-    "gov-forecast-debt"
-   ]
+   "chart_ids": []
   }
  ]
 }
