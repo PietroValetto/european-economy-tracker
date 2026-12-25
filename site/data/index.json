@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "built_at": "2026-12-24T21:22:12Z",
+ "built_at": "2026-12-25T11:53:44Z",
  "pages": [
   {
    "id": "gdp",
@@ -746,6 +746,7 @@
    "error": "FetchError: HTTP 503",
    "chart_ids": [
     "intl-inflation",
+    "intl-overview",
     "intl-real-policy-rates"
    ]
   },
@@ -753,6 +754,7 @@
    "id": "bis_policy_rate",
    "error": "FetchError: HTTP 503",
    "chart_ids": [
+    "intl-overview",
     "intl-policy-rates",
     "intl-real-policy-rates"
    ]
@@ -767,12 +769,18 @@
   {
    "id": "ec_fc_balance",
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "chart_ids": []
+   "chart_ids": [
+    "fiscal-table",
+    "gov-forecast-deficit"
+   ]
   },
   {
    "id": "ec_fc_debt",
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "chart_ids": []
+   "chart_ids": [
+    "fiscal-table",
+    "gov-forecast-debt"
+   ]
   }
  ]
 }
