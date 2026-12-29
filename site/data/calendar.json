@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-28T14:08:10Z",
- "from": "2026-12-28",
- "to": "2027-02-11",
+ "built_at": "2026-12-29T13:20:45Z",
+ "from": "2026-12-29",
+ "to": "2027-02-12",
  "events": [
   {
    "id": "2027-01-06-hicp-flash",
@@ -640,6 +640,23 @@
     "services-turnover"
    ],
    "period": null
+  },
+  {
+   "id": "2027-02-12-industrial-production",
+   "date": "2027-02-12",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "Industrial production, December 2026",
+   "publisher": "Eurostat",
+   "tier": 2,
+   "datasets": [
+    "sts_inpr_m"
+   ],
+   "chart_ids": [
+    "industrial-production",
+    "monthly-activity-table"
+   ],
+   "period": "2026-12"
   }
  ]
 }
