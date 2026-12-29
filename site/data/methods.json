@@ -421,7 +421,7 @@
    "frequency": "D",
    "caveats": "A rise means a stronger euro.",
    "original": false,
-   "updated": "2026-12-28T14:57:01+0000"
+   "updated": "2026-12-29T14:56:58+0000"
   },
   {
    "id": "euro-effective-rate",
@@ -497,7 +497,7 @@
    "frequency": "W",
    "caveats": "Quarter-end revaluations of gold and foreign currency cause small jumps.",
    "original": false,
-   "updated": "2026-12-22T14:26:22+0000"
+   "updated": "2026-12-29T14:14:30+0000"
   },
   {
    "id": "fiscal-table",
@@ -1695,7 +1695,7 @@
    "frequency": "M",
    "caveats": "",
    "original": false,
-   "updated": "2026-12-29T11:00:00+0000"
+   "updated": "2026-12-29T15:18:15+0000"
   },
   {
    "id": "money-credit",
@@ -1712,7 +1712,7 @@
    "frequency": "M",
    "caveats": "Loans are adjusted for sales, securitisation and cash pooling (ECB definition).",
    "original": false,
-   "updated": "2026-11-26T09:00:00+0000"
+   "updated": "2026-12-29T22:17:43+0000"
   },
   {
    "id": "monthly-activity-table",
