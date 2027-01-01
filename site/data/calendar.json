@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-31T12:57:19Z",
- "from": "2026-12-31",
- "to": "2027-02-14",
+ "built_at": "2027-01-01T13:25:28Z",
+ "from": "2027-01-01",
+ "to": "2027-02-15",
  "events": [
   {
    "id": "2027-01-06-hicp-flash",
@@ -656,6 +656,51 @@
     "industrial-production",
     "monthly-activity-table"
    ],
+   "period": "2026-12"
+  },
+  {
+   "id": "2027-02-15-gdp-flash",
+   "date": "2027-02-15",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "GDP and employment, flash estimate, Q4 2026",
+   "publisher": "Eurostat",
+   "tier": 1,
+   "datasets": [
+    "namq_10_gdp",
+    "namq_10_pe"
+   ],
+   "chart_ids": [
+    "gdp-growth",
+    "europe-at-a-glance",
+    "gdp-contributions",
+    "gdp-country-heatmap",
+    "gdp-level",
+    "gdp-level-countries",
+    "gdp-table",
+    "intl-gdp-growth",
+    "intl-gdp-level",
+    "intl-overview",
+    "real-wages",
+    "wage-growth",
+    "wages-table",
+    "employment-growth",
+    "employment-level"
+   ],
+   "period": "2026-Q4"
+  },
+  {
+   "id": "2027-02-15-trade",
+   "date": "2027-02-15",
+   "time": "11:00",
+   "tz": "Europe/Brussels",
+   "title": "International trade in goods, December 2026",
+   "publisher": "Eurostat",
+   "tier": 2,
+   "datasets": [
+    "ext_st_eu27_2020sitc"
+   ],
+   "chart_ids": [],
    "period": "2026-12"
   }
  ]
